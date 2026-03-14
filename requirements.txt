@@ -1,0 +1,5 @@
+aiohttp==3.9.1
+duckdb==1.0.0
+dome-api-sdk==0.1.0
+nest-asyncio==1.5.8
+pandas==2.1.3
